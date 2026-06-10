@@ -15,3 +15,22 @@ This includes:
 all done in a reproducible and preservable way that can scale to HL-LHC requirements.
 
 The official AGC documentation can be found [at this link](https://agc.readthedocs.io/en/latest/index.html).
+
+## Setup
+
+With your package manager of choice:
+- `conda`:
+    - Create a new environment: `conda env create -f environment.yml`
+    - Activate the newly created environment: `conda activate root-agc`
+- `pip`:
+    - Create a new venv: `python -m venv .venv`
+    - Source the venv: `source .venv/bin/activate`
+    - Install dependencies: `pip install -r requirements.txt`
+- `uv`:
+    - Create a new venv: `uv venv`
+    - Source the venv: `source .venv/bin/activate`
+    - Install dependencies: `uv pip install -r requirements.txt`
+
+## Example
+
+Launch a test run via `python analysis.py -n 5 --remote-data-prefix='root://eospublic.cern.ch//eos/root-eos/AGC'`
